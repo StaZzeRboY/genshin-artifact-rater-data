@@ -1,0 +1,2182 @@
+{
+ "version": 1,
+ "updated": "2026-12-11T22:08:22+00:00",
+ "full_refresh": "2026-12-11T22:08:22+00:00",
+ "chars": {
+  "Aino": {
+   "sets": [
+    "Silken Moon's Serenade",
+    "Instructor",
+    "Noblesse Oblige",
+    "Scroll of the Hero of Cinder City",
+    "Deepwood Memories",
+    "Gilded Dreams"
+   ]
+  },
+  "Albedo": {
+   "sets": [
+    "Husk of Opulent Dreams",
+    "Golden Troupe"
+   ],
+   "mains": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "def_",
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Alhaitham": {
+   "sets": [
+    "Gilded Dreams",
+    "Golden Troupe",
+    "Marechaussee Hunter",
+    "Deepwood Memories"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Alyosha": {
+   "sets": [
+    "Heart of the Furnace",
+    "Noblesse Oblige",
+    "Instructor",
+    "Deepwood Memories",
+    "Silken Moon's Serenade",
+    "Scroll of the Hero of Cinder City"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "heal",
+     "cr"
+    ]
+   }
+  },
+  "Amber": {
+   "sets": [
+    "Instructor",
+    "Scroll of the Hero of Cinder City",
+    "Noblesse Oblige"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Arataki Itto": {
+   "sets": [
+    "Husk of Opulent Dreams",
+    "Marechaussee Hunter",
+    "Retracing Bolide",
+    "Long Night's Oath"
+   ],
+   "mains": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "elem",
+     "def_"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Arlecchino": {
+   "sets": [
+    "Fragment of Harmonic Whimsy",
+    "Night of the Sky's Unveiling",
+    "Unfinished Reverie",
+    "Gladiator's Finale",
+    "Echoes of an Offering",
+    "Desert Pavilion Chronicle"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Baizhu": {
+   "sets": [
+    "Deepwood Memories",
+    "Scroll of the Hero of Cinder City",
+    "Noblesse Oblige",
+    "Ocean-Hued Clam",
+    "Instructor",
+    "Silken Moon's Serenade"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_",
+     "heal",
+     "cr"
+    ]
+   }
+  },
+  "Barbara": {
+   "sets": [
+    "Maiden Beloved",
+    "Ocean-Hued Clam",
+    "Tenacity of the Millelith",
+    "Wanderer's Troupe"
+   ]
+  },
+  "Beidou": {
+   "sets": [
+    "Emblem of Severed Fate",
+    "Noblesse Oblige",
+    "Thundering Fury",
+    "Thundersoother"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "er"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Bennett": {
+   "sets": [
+    "Noblesse Oblige",
+    "Scroll of the Hero of Cinder City",
+    "Instructor",
+    "Thundering Fury",
+    "Crimson Witch of Flames",
+    "Marechaussee Hunter"
+   ]
+  },
+  "Candace": {
+   "sets": [
+    "Flower of Paradise Lost",
+    "Gilded Dreams",
+    "Silken Moon's Serenade",
+    "Deepwood Memories"
+   ],
+   "mains": {
+    "sands": [
+     "hp_",
+     "er"
+    ],
+    "goblet": [
+     "hp_",
+     "elem"
+    ],
+    "circlet": [
+     "hp_",
+     "cr"
+    ]
+   }
+  },
+  "Charlotte": {
+   "sets": [
+    "Noblesse Oblige",
+    "Tenacity of the Millelith",
+    "Ocean-Hued Clam",
+    "Blizzard Strayer",
+    "Golden Troupe",
+    "Maiden Beloved"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "atk_"
+    ],
+    "goblet": [
+     "atk_",
+     "elem"
+    ],
+    "circlet": [
+     "heal",
+     "cr"
+    ]
+   }
+  },
+  "Chasca": {
+   "sets": [
+    "Obsidian Codex",
+    "Marechaussee Hunter",
+    "Shimenawa's Reminiscence",
+    "Viridescent Venerer",
+    "Wanderer's Troupe",
+    "Desert Pavilion Chronicle"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_",
+     "elem"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  },
+  "Chevreuse": {
+   "sets": [
+    "Noblesse Oblige",
+    "Song of Days Past",
+    "Scroll of the Hero of Cinder City",
+    "Emblem of Severed Fate",
+    "Tenacity of the Millelith",
+    "Golden Troupe"
+   ]
+  },
+  "Chiori": {
+   "sets": [
+    "Golden Troupe",
+    "Husk of Opulent Dreams",
+    "Night of the Sky's Unveiling",
+    "Silken Moon's Serenade"
+   ],
+   "mains": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "def_",
+     "elem"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  },
+  "Chongyun": {
+   "sets": [
+    "Noblesse Oblige",
+    "Emblem of Severed Fate",
+    "Gilded Dreams",
+    "Blizzard Strayer",
+    "Lavawalker"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em",
+     "er"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  },
+  "Citlali": {
+   "sets": [
+    "Scroll of the Hero of Cinder City",
+    "Tenacity of the Millelith",
+    "Noblesse Oblige",
+    "Archaic Petra",
+    "Instructor"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "er"
+    ],
+    "goblet": [
+     "em",
+     "elem"
+    ],
+    "circlet": [
+     "em",
+     "cr"
+    ]
+   }
+  },
+  "Clorinde": {
+   "sets": [
+    "Fragment of Harmonic Whimsy",
+    "Thundering Fury",
+    "Echoes of an Offering",
+    "Gladiator's Finale"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Collei": {
+   "sets": [
+    "Deepwood Memories",
+    "Scroll of the Hero of Cinder City",
+    "Instructor",
+    "Tenacity of the Millelith",
+    "Noblesse Oblige",
+    "Gilded Dreams"
+   ]
+  },
+  "Columbina": {
+   "sets": [
+    "Silken Moon's Serenade",
+    "Aubade of Morningstar and Moon",
+    "Night of the Sky's Unveiling",
+    "Gilded Dreams",
+    "Flower of Paradise Lost",
+    "Tenacity of the Millelith"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "cr",
+     "hp_"
+    ]
+   }
+  },
+  "Cyno": {
+   "sets": [
+    "Thundering Fury",
+    "Gilded Dreams",
+    "Gladiator's Finale",
+    "Flower of Paradise Lost"
+   ]
+  },
+  "Dahlia": {
+   "sets": [
+    "Noblesse Oblige",
+    "Scroll of the Hero of Cinder City",
+    "Archaic Petra"
+   ],
+   "mains": {
+    "sands": [
+     "hp_",
+     "er"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_",
+     "cr"
+    ]
+   }
+  },
+  "Dehya": {
+   "sets": [
+    "Marechaussee Hunter",
+    "Vourukasha's Glow",
+    "Emblem of Severed Fate",
+    "Night of the Sky's Unveiling",
+    "Unfinished Reverie",
+    "Long Night's Oath"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "hp_"
+    ],
+    "goblet": [
+     "em",
+     "hp_"
+    ],
+    "circlet": [
+     "cr",
+     "em",
+     "hp_",
+     "heal"
+    ]
+   }
+  },
+  "Diluc": {
+   "sets": [
+    "Crimson Witch of Flames",
+    "Flower of Paradise Lost",
+    "Gilded Dreams"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  },
+  "Diona": {
+   "sets": [
+    "Noblesse Oblige",
+    "Scroll of the Hero of Cinder City",
+    "Song of Days Past",
+    "Tenacity of the Millelith",
+    "Deepwood Memories",
+    "Instructor"
+   ],
+   "mains": {
+    "sands": [
+     "hp_",
+     "er"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_",
+     "heal",
+     "cr"
+    ]
+   }
+  },
+  "Dori": {
+   "sets": [
+    "Gilded Dreams",
+    "Thundering Fury",
+    "Thundersoother",
+    "Flower of Paradise Lost",
+    "Noblesse Oblige",
+    "Deepwood Memories"
+   ]
+  },
+  "Durin": {
+   "sets": [
+    "Celestial Gift",
+    "Noblesse Oblige",
+    "Deepwood Memories",
+    "Scroll of the Hero of Cinder City",
+    "Archaic Petra",
+    "Silken Moon's Serenade"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Emilie": {
+   "sets": [
+    "Unfinished Reverie",
+    "Deepwood Memories",
+    "Golden Troupe"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Escoffier": {
+   "sets": [
+    "Tenacity of the Millelith",
+    "Scroll of the Hero of Cinder City",
+    "Noblesse Oblige",
+    "Golden Troupe",
+    "Blizzard Strayer"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "er"
+    ],
+    "goblet": [
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Eula": {
+   "sets": [
+    "Pale Flame",
+    "Emblem of Severed Fate"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "er"
+    ],
+    "goblet": [
+     "phys"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Faruzan": {
+   "sets": [
+    "Tenacity of the Millelith",
+    "Golden Troupe",
+    "Noblesse Oblige",
+    "Viridescent Venerer",
+    "The Exile"
+   ]
+  },
+  "Fischl": {
+   "sets": [
+    "Golden Troupe",
+    "Thundering Fury",
+    "Thundersoother",
+    "Gilded Dreams",
+    "Tenacity of the Millelith",
+    "Pale Flame"
+   ]
+  },
+  "Flins": {
+   "sets": [
+    "Night of the Sky's Unveiling",
+    "Marechaussee Hunter",
+    "Thundering Fury",
+    "Gilded Dreams"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em"
+    ],
+    "goblet": [
+     "atk_",
+     "em"
+    ],
+    "circlet": [
+     "cd",
+     "cr"
+    ]
+   }
+  },
+  "Freminet": {
+   "sets": [
+    "Blizzard Strayer",
+    "Prayers to Springtime",
+    "Golden Troupe",
+    "Marechaussee Hunter",
+    "Pale Flame",
+    "Long Night's Oath"
+   ]
+  },
+  "Furina": {
+   "sets": [
+    "Golden Troupe",
+    "Tenacity of the Millelith",
+    "Scroll of the Hero of Cinder City",
+    "Silken Moon's Serenade",
+    "Marechaussee Hunter"
+   ],
+   "mains": {
+    "sands": [
+     "hp_",
+     "er"
+    ],
+    "goblet": [
+     "hp_",
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Gaming": {
+   "sets": [
+    "Crimson Witch of Flames",
+    "Long Night's Oath",
+    "Gilded Dreams",
+    "Marechaussee Hunter",
+    "Vermillion Hereafter"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Ganyu": {
+   "sets": [
+    "Blizzard Strayer",
+    "Marechaussee Hunter",
+    "Wanderer's Troupe",
+    "Shimenawa's Reminiscence",
+    "Unfinished Reverie",
+    "Noblesse Oblige"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "atk_"
+    ]
+   }
+  },
+  "Gorou": {
+   "sets": [
+    "Scroll of the Hero of Cinder City",
+    "Noblesse Oblige",
+    "The Exile",
+    "Instructor",
+    "Silken Moon's Serenade"
+   ]
+  },
+  "Hu Tao": {
+   "sets": [
+    "Crimson Witch of Flames",
+    "Shimenawa's Reminiscence",
+    "Gilded Dreams"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "hp_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Iansan": {
+   "sets": [
+    "Scroll of the Hero of Cinder City",
+    "Noblesse Oblige"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "er"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_",
+     "cr"
+    ]
+   }
+  },
+  "Ifa": {
+   "sets": [
+    "Viridescent Venerer",
+    "Obsidian Codex",
+    "Marechaussee Hunter",
+    "Night of the Sky's Unveiling"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "er"
+    ],
+    "goblet": [
+     "em"
+    ],
+    "circlet": [
+     "em",
+     "heal"
+    ]
+   }
+  },
+  "Illuga": {
+   "sets": [
+    "Silken Moon's Serenade",
+    "Instructor",
+    "Scroll of the Hero of Cinder City",
+    "Noblesse Oblige",
+    "The Exile",
+    "Tenacity of the Millelith"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "er"
+    ],
+    "goblet": [
+     "em"
+    ],
+    "circlet": [
+     "em",
+     "cr"
+    ]
+   }
+  },
+  "Ineffa": {
+   "sets": [
+    "Aubade of Morningstar and Moon",
+    "Silken Moon's Serenade",
+    "Gilded Dreams",
+    "Night of the Sky's Unveiling",
+    "Thundering Fury",
+    "Tenacity of the Millelith"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em",
+     "er"
+    ],
+    "goblet": [
+     "atk_",
+     "em"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  },
+  "Jahoda": {
+   "sets": [
+    "Viridescent Venerer",
+    "Silken Moon's Serenade",
+    "Tenacity of the Millelith",
+    "Instructor",
+    "Deepwood Memories"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "cr",
+     "heal",
+     "atk_"
+    ]
+   }
+  },
+  "Jean": {
+   "sets": [
+    "Viridescent Venerer",
+    "Noblesse Oblige",
+    "Ocean-Hued Clam"
+   ]
+  },
+  "Kachina": {
+   "sets": [
+    "Scroll of the Hero of Cinder City",
+    "Archaic Petra",
+    "Noblesse Oblige",
+    "Tenacity of the Millelith",
+    "Obsidian Codex"
+   ],
+   "mains": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Kaedehara Kazuha": {
+   "sets": [
+    "Viridescent Venerer"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "er"
+    ],
+    "goblet": [
+     "em"
+    ],
+    "circlet": [
+     "em"
+    ]
+   }
+  },
+  "Kaeya": {
+   "sets": [
+    "Blizzard Strayer",
+    "Emblem of Severed Fate",
+    "Gilded Dreams",
+    "Marechaussee Hunter",
+    "Unfinished Reverie",
+    "Noblesse Oblige"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Kamisato Ayaka": {
+   "sets": [
+    "Blizzard Strayer",
+    "Marechaussee Hunter"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "cr",
+     "atk_"
+    ]
+   }
+  },
+  "Kamisato Ayato": {
+   "sets": [
+    "Heart of Depth",
+    "Gladiator's Finale",
+    "Nymph's Dream",
+    "Echoes of an Offering",
+    "Marechaussee Hunter",
+    "Blizzard Strayer"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "er"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Kaveh": {
+   "sets": [
+    "Deepwood Memories",
+    "Ocean-Hued Clam",
+    "Instructor",
+    "Flower of Paradise Lost",
+    "Gilded Dreams"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "em"
+    ],
+    "goblet": [
+     "em"
+    ],
+    "circlet": [
+     "em",
+     "cr",
+     "heal"
+    ]
+   }
+  },
+  "Keqing": {
+   "sets": [
+    "Marechaussee Hunter",
+    "Night of the Sky's Unveiling",
+    "Thundersoother",
+    "Thundering Fury",
+    "Gilded Dreams",
+    "Fragment of Harmonic Whimsy"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  },
+  "Kinich": {
+   "sets": [
+    "Obsidian Codex",
+    "Unfinished Reverie",
+    "Marechaussee Hunter",
+    "Golden Troupe",
+    "Deepwood Memories"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Kirara": {
+   "sets": [
+    "Instructor",
+    "Tenacity of the Millelith",
+    "Deepwood Memories",
+    "Noblesse Oblige"
+   ],
+   "mains": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_",
+     "cr"
+    ]
+   }
+  },
+  "Klee": {
+   "sets": [
+    "A Day Carved From Rising Winds",
+    "Crimson Witch of Flames",
+    "Marechaussee Hunter",
+    "Night of the Sky's Unveiling",
+    "Unfinished Reverie",
+    "Gilded Dreams"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Kujou Sara": {
+   "sets": [
+    "Emblem of Severed Fate",
+    "Noblesse Oblige",
+    "Tenacity of the Millelith",
+    "Thundering Fury"
+   ]
+  },
+  "Kuki Shinobu": {
+   "sets": [
+    "Tenacity of the Millelith",
+    "Noblesse Oblige",
+    "Ocean-Hued Clam",
+    "Song of Days Past",
+    "Scroll of the Hero of Cinder City"
+   ],
+   "mains": {
+    "sands": [
+     "em"
+    ],
+    "goblet": [
+     "em"
+    ],
+    "circlet": [
+     "em"
+    ]
+   }
+  },
+  "Lan Yan": {
+   "sets": [
+    "Viridescent Venerer",
+    "Scroll of the Hero of Cinder City",
+    "Golden Troupe"
+   ]
+  },
+  "Lauma": {
+   "sets": [
+    "Silken Moon's Serenade",
+    "Deepwood Memories",
+    "Gilded Dreams",
+    "Night of the Sky's Unveiling"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "er"
+    ],
+    "goblet": [
+     "em"
+    ],
+    "circlet": [
+     "em",
+     "cr"
+    ]
+   }
+  },
+  "Layla": {
+   "sets": [
+    "Tenacity of the Millelith",
+    "Blizzard Strayer",
+    "Emblem of Severed Fate",
+    "Noblesse Oblige",
+    "Instructor",
+    "Deepwood Memories"
+   ],
+   "mains": {
+    "sands": [
+     "hp_",
+     "er"
+    ],
+    "goblet": [
+     "hp_",
+     "elem"
+    ],
+    "circlet": [
+     "hp_",
+     "cr"
+    ]
+   }
+  },
+  "Linnea": {
+   "sets": [
+    "Husk of Opulent Dreams",
+    "Aubade of Morningstar and Moon",
+    "Silken Moon's Serenade",
+    "Instructor",
+    "Tenacity of the Millelith"
+   ],
+   "mains": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "def_"
+    ],
+    "circlet": [
+     "cr",
+     "def_"
+    ]
+   }
+  },
+  "Lisa": {
+   "sets": [
+    "Emblem of Severed Fate",
+    "Scroll of the Hero of Cinder City",
+    "Noblesse Oblige",
+    "Gilded Dreams"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Lohen": {
+   "sets": [
+    "A Day Carved From Rising Winds",
+    "Shimenawa's Reminiscence",
+    "Unfinished Reverie",
+    "Marechaussee Hunter",
+    "Blizzard Strayer"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em"
+    ],
+    "goblet": [
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "cd",
+     "cr"
+    ]
+   }
+  },
+  "Lynette": {
+   "sets": [
+    "Viridescent Venerer",
+    "Emblem of Severed Fate",
+    "Noblesse Oblige",
+    "Marechaussee Hunter",
+    "Desert Pavilion Chronicle",
+    "Gilded Dreams"
+   ]
+  },
+  "Lyney": {
+   "sets": [
+    "Marechaussee Hunter",
+    "Lavawalker",
+    "Vermillion Hereafter",
+    "Shimenawa's Reminiscence",
+    "Wanderer's Troupe",
+    "Retracing Bolide"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Mavuika": {
+   "sets": [
+    "Scroll of the Hero of Cinder City",
+    "Tenacity of the Millelith",
+    "Archaic Petra",
+    "Instructor",
+    "Deepwood Memories",
+    "Obsidian Codex"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  },
+  "Mika": {
+   "sets": [
+    "Noblesse Oblige",
+    "Ocean-Hued Clam",
+    "Song of Days Past",
+    "The Exile"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  },
+  "Mualani": {
+   "sets": [
+    "Obsidian Codex",
+    "Unfinished Reverie",
+    "Heart of Depth"
+   ],
+   "mains": {
+    "sands": [
+     "hp_",
+     "em"
+    ],
+    "goblet": [
+     "elem",
+     "hp_"
+    ],
+    "circlet": [
+     "cd",
+     "hp_"
+    ]
+   }
+  },
+  "Nahida": {
+   "sets": [
+    "Deepwood Memories",
+    "Scroll of the Hero of Cinder City",
+    "Tenacity of the Millelith",
+    "Golden Troupe",
+    "Gilded Dreams",
+    "Instructor"
+   ],
+   "mains": {
+    "sands": [
+     "em"
+    ],
+    "goblet": [
+     "em",
+     "elem"
+    ],
+    "circlet": [
+     "em",
+     "cr"
+    ]
+   }
+  },
+  "Navia": {
+   "sets": [
+    "Nighttime Whispers in the Echoing Woods",
+    "Marechaussee Hunter",
+    "Golden Troupe"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "er"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Nefer": {
+   "sets": [
+    "Night of the Sky's Unveiling",
+    "Gilded Dreams"
+   ],
+   "mains": {
+    "sands": [
+     "em"
+    ],
+    "goblet": [
+     "em"
+    ],
+    "circlet": [
+     "cr",
+     "em"
+    ]
+   }
+  },
+  "Neuvillette": {
+   "sets": [
+    "Marechaussee Hunter",
+    "Heart of Depth",
+    "Night of the Sky's Unveiling",
+    "Retracing Bolide",
+    "Wanderer's Troupe",
+    "Nymph's Dream"
+   ],
+   "mains": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "elem",
+     "hp_"
+    ],
+    "circlet": [
+     "cr",
+     "hp_"
+    ]
+   }
+  },
+  "Nicole": {
+   "sets": [
+    "Celestial Gift",
+    "Scroll of the Hero of Cinder City",
+    "Noblesse Oblige"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "er"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_"
+    ]
+   }
+  },
+  "Nilou": {
+   "sets": [
+    "Tenacity of the Millelith",
+    "Vourukasha's Glow",
+    "Wanderer's Troupe",
+    "Gilded Dreams",
+    "Flower of Paradise Lost",
+    "Night of the Sky's Unveiling"
+   ],
+   "mains": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_"
+    ]
+   }
+  },
+  "Ningguang": {
+   "sets": [
+    "Nighttime Whispers in the Echoing Woods",
+    "Marechaussee Hunter",
+    "Unfinished Reverie",
+    "Thundersoother",
+    "Lavawalker",
+    "Emblem of Severed Fate"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Noelle": {
+   "sets": [
+    "Husk of Opulent Dreams",
+    "Night of the Sky's Unveiling",
+    "Marechaussee Hunter",
+    "Gladiator's Finale",
+    "Retracing Bolide",
+    "Archaic Petra"
+   ]
+  },
+  "Odette": {
+   "sets": [
+    "Heart of the Furnace",
+    "Disenchantment in Deep Shadow",
+    "A Day Carved From Rising Winds",
+    "Blizzard Strayer",
+    "Tenacity of the Millelith"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Ororon": {
+   "sets": [
+    "Scroll of the Hero of Cinder City",
+    "Noblesse Oblige",
+    "Instructor"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "er"
+    ],
+    "goblet": [
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Prune": {
+   "sets": [
+    "Viridescent Venerer",
+    "Celestial Gift",
+    "Scroll of the Hero of Cinder City",
+    "Noblesse Oblige"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_"
+    ]
+   }
+  },
+  "Qiqi": {
+   "sets": [
+    "Tenacity of the Millelith",
+    "Scroll of the Hero of Cinder City",
+    "Instructor",
+    "Noblesse Oblige",
+    "Ocean-Hued Clam",
+    "Song of Days Past"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "cr",
+     "atk_",
+     "heal"
+    ]
+   }
+  },
+  "Raiden Shogun": {
+   "sets": [
+    "Flower of Paradise Lost",
+    "Gilded Dreams",
+    "Deepwood Memories",
+    "Tenacity of the Millelith",
+    "Scroll of the Hero of Cinder City"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "em"
+    ],
+    "goblet": [
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Razor": {
+   "sets": [
+    "Pale Flame",
+    "Thundering Fury",
+    "Gilded Dreams",
+    "Thundersoother",
+    "Gladiator's Finale",
+    "Marechaussee Hunter"
+   ]
+  },
+  "Rosaria": {
+   "sets": [
+    "Noblesse Oblige",
+    "Scroll of the Hero of Cinder City",
+    "Emblem of Severed Fate",
+    "Archaic Petra"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Sandrone": {
+   "sets": [
+    "Disenchantment in Deep Shadow",
+    "Gilded Dreams",
+    "A Day Carved From Rising Winds"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  },
+  "Sangonomiya Kokomi": {
+   "sets": [
+    "Flower of Paradise Lost",
+    "Gilded Dreams",
+    "Deepwood Memories",
+    "Ocean-Hued Clam"
+   ],
+   "mains": {
+    "sands": [
+     "hp_",
+     "er"
+    ],
+    "goblet": [
+     "elem",
+     "hp_"
+    ],
+    "circlet": [
+     "heal"
+    ]
+   }
+  },
+  "Sayu": {
+   "sets": [
+    "Viridescent Venerer",
+    "Deepwood Memories",
+    "Noblesse Oblige",
+    "Ocean-Hued Clam"
+   ]
+  },
+  "Sethos": {
+   "sets": [
+    "Wanderer's Troupe",
+    "Gilded Dreams",
+    "Desert Pavilion Chronicle"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "er"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Shenhe": {
+   "sets": [
+    "Noblesse Oblige",
+    "Scroll of the Hero of Cinder City",
+    "Blizzard Strayer"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "er"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_",
+     "cr"
+    ]
+   }
+  },
+  "Shikanoin Heizou": {
+   "sets": [
+    "Viridescent Venerer",
+    "Lavawalker",
+    "Thundersoother"
+   ]
+  },
+  "Sigewinne": {
+   "sets": [
+    "Ocean-Hued Clam",
+    "Song of Days Past",
+    "Emblem of Severed Fate",
+    "Tenacity of the Millelith",
+    "Noblesse Oblige",
+    "Fragment of Harmonic Whimsy"
+   ],
+   "mains": {
+    "sands": [
+     "hp_",
+     "er"
+    ],
+    "goblet": [
+     "hp_",
+     "elem"
+    ],
+    "circlet": [
+     "hp_",
+     "cr"
+    ]
+   }
+  },
+  "Skirk": {
+   "sets": [
+    "Finale of the Deep Galleries",
+    "Marechaussee Hunter",
+    "Blizzard Strayer",
+    "Gladiator's Finale"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "cr",
+     "atk_"
+    ]
+   }
+  },
+  "Sucrose": {
+   "sets": [
+    "Viridescent Venerer",
+    "Scroll of the Hero of Cinder City",
+    "Deepwood Memories",
+    "Instructor",
+    "Silken Moon's Serenade"
+   ],
+   "mains": {
+    "sands": [
+     "em"
+    ],
+    "goblet": [
+     "em"
+    ],
+    "circlet": [
+     "em"
+    ]
+   }
+  },
+  "Tartaglia": {
+   "sets": [
+    "Nymph's Dream",
+    "Heart of Depth"
+   ]
+  },
+  "Thoma": {
+   "sets": [
+    "Noblesse Oblige"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_",
+     "cr"
+    ]
+   }
+  },
+  "Tighnari": {
+   "mains": {
+    "sands": [
+     "atk_",
+     "em"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Varesa": {
+   "sets": [
+    "Long Night's Oath",
+    "Obsidian Codex",
+    "Marechaussee Hunter",
+    "Thundering Fury",
+    "Scroll of the Hero of Cinder City",
+    "Emblem of Severed Fate"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  },
+  "Varka": {
+   "sets": [
+    "A Day Carved From Rising Winds",
+    "Marechaussee Hunter",
+    "Scarlet Proof",
+    "Shimenawa's Reminiscence",
+    "Desert Pavilion Chronicle",
+    "Blizzard Strayer"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "cd",
+     "cr"
+    ]
+   }
+  },
+  "Venti": {
+   "sets": [
+    "Viridescent Venerer"
+   ],
+   "mains": {
+    "sands": [
+     "em",
+     "atk_",
+     "er"
+    ],
+    "goblet": [
+     "em",
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "em",
+     "cr"
+    ]
+   }
+  },
+  "Vodyanitsa": {
+   "sets": [
+    "Tenacity of the Millelith",
+    "Vourukasha's Glow",
+    "Scroll of the Hero of Cinder City",
+    "Archaic Petra",
+    "Ocean-Hued Clam",
+    "Song of Days Past"
+   ],
+   "mains": {
+    "sands": [
+     "hp_"
+    ],
+    "goblet": [
+     "hp_"
+    ],
+    "circlet": [
+     "hp_"
+    ]
+   }
+  },
+  "Wanderer": {
+   "sets": [
+    "Viridescent Venerer"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Wriothesley": {
+   "sets": [
+    "Marechaussee Hunter",
+    "Unfinished Reverie",
+    "Blizzard Strayer",
+    "Shimenawa's Reminiscence"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em"
+    ],
+    "goblet": [
+     "atk_",
+     "em"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Xiangling": {
+   "sets": [
+    "Emblem of Severed Fate",
+    "Crimson Witch of Flames",
+    "Gilded Dreams",
+    "Flower of Paradise Lost"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "em",
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Xianyun": {
+   "sets": [
+    "Viridescent Venerer",
+    "Ocean-Hued Clam",
+    "Noblesse Oblige",
+    "Song of Days Past",
+    "Emblem of Severed Fate",
+    "Maiden Beloved"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "atk_"
+    ],
+    "goblet": [
+     "atk_"
+    ],
+    "circlet": [
+     "atk_"
+    ]
+   }
+  },
+  "Xiao": {
+   "sets": [
+    "Vermillion Hereafter",
+    "Marechaussee Hunter",
+    "Desert Pavilion Chronicle"
+   ],
+   "mains": {
+    "sands": [
+     "atk_"
+    ],
+    "goblet": [
+     "elem",
+     "atk_"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Xilonen": {
+   "sets": [
+    "Scroll of the Hero of Cinder City",
+    "Archaic Petra",
+    "Instructor",
+    "Noblesse Oblige"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "def_"
+    ],
+    "goblet": [
+     "def_"
+    ],
+    "circlet": [
+     "cr",
+     "heal"
+    ]
+   }
+  },
+  "Xingqiu": {
+   "sets": [
+    "Emblem of Severed Fate",
+    "Marechaussee Hunter",
+    "Noblesse Oblige",
+    "Scroll of the Hero of Cinder City",
+    "Archaic Petra",
+    "Deepwood Memories"
+   ],
+   "mains": {
+    "sands": [
+     "er",
+     "atk_"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  },
+  "Yae Miko": {
+   "sets": [
+    "Golden Troupe",
+    "Gilded Dreams",
+    "Unfinished Reverie",
+    "Night of the Sky's Unveiling",
+    "Silken Moon's Serenade",
+    "Tenacity of the Millelith"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em"
+    ],
+    "goblet": [
+     "atk_",
+     "em"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Yaoyao": {
+   "sets": [
+    "Deepwood Memories",
+    "Instructor",
+    "Tenacity of the Millelith",
+    "Maiden Beloved",
+    "Gilded Dreams",
+    "The Exile"
+   ]
+  },
+  "Yelan": {
+   "sets": [
+    "Emblem of Severed Fate",
+    "Marechaussee Hunter",
+    "Nymph's Dream",
+    "Noblesse Oblige",
+    "Scroll of the Hero of Cinder City",
+    "Archaic Petra"
+   ],
+   "mains": {
+    "sands": [
+     "hp_",
+     "er"
+    ],
+    "goblet": [
+     "elem",
+     "hp_"
+    ],
+    "circlet": [
+     "cr",
+     "hp_"
+    ]
+   }
+  },
+  "Yoimiya": {
+   "sets": [
+    "Shimenawa's Reminiscence",
+    "Echoes of an Offering",
+    "Marechaussee Hunter",
+    "Night of the Sky's Unveiling",
+    "Crimson Witch of Flames",
+    "Gilded Dreams"
+   ],
+   "mains": {
+    "sands": [
+     "atk_",
+     "em"
+    ],
+    "goblet": [
+     "elem"
+    ],
+    "circlet": [
+     "cr",
+     "cd"
+    ]
+   }
+  },
+  "Yumemizuki Mizuki": {
+   "sets": [
+    "Gilded Dreams",
+    "Scarlet Proof",
+    "Viridescent Venerer"
+   ],
+   "mains": {
+    "sands": [
+     "em"
+    ],
+    "goblet": [
+     "em"
+    ],
+    "circlet": [
+     "cr",
+     "em"
+    ]
+   }
+  },
+  "Yun Jin": {
+   "sets": [
+    "Husk of Opulent Dreams",
+    "Noblesse Oblige",
+    "Archaic Petra",
+    "Scroll of the Hero of Cinder City"
+   ],
+   "mains": {
+    "sands": [
+     "def_",
+     "er"
+    ],
+    "goblet": [
+     "def_"
+    ],
+    "circlet": [
+     "def_"
+    ]
+   }
+  },
+  "Zhongli": {
+   "sets": [
+    "Tenacity of the Millelith",
+    "Archaic Petra",
+    "Deepwood Memories",
+    "Instructor",
+    "Silken Moon's Serenade",
+    "Scroll of the Hero of Cinder City"
+   ]
+  },
+  "Zibai": {
+   "sets": [
+    "Night of the Sky's Unveiling",
+    "Husk of Opulent Dreams"
+   ],
+   "mains": {
+    "sands": [
+     "def_"
+    ],
+    "goblet": [
+     "def_"
+    ],
+    "circlet": [
+     "cr"
+    ]
+   }
+  }
+ }
+}
